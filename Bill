@@ -1,3 +1,6 @@
 reda item1, item 2,
 total
 display bill
+add disocunt
+if amount > 100 give 10%
+else 5%
