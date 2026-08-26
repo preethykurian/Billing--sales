@@ -4,3 +4,4 @@ display bill
 add disocunt
 if amount > 100 give 10%
 else 5%
+if item is more than 10 give coupon 1 OMR
